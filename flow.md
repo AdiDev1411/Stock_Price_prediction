@@ -4,6 +4,7 @@
 flowchart TD
     A[Start app.py] --> B[Load model xgb.pkl]
     B --> C[Load metadata model_metadata.json]
+    
     C --> D[Read user inputs from sidebar]
     D --> E[Download stock data with yfinance]
     E --> F[Build technical indicators in indicators.py]

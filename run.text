@@ -1,0 +1,3 @@
+d:\Stock_price_prediction\venv\Scripts\activate.bat
+
+streamlit run app.py
